@@ -6,8 +6,8 @@ watch:
 time_zone: Europe/Zurich
 
 variables:
-  Note: "Dinner at 7"
-  DateSent: "12 Nov 2026"
+  Note: "Shopping list\n- Apples\n- Oat milk\n- Fresh bread\n- Coffee"
+  DateSent: "1 Jan 2027"
   trmnl:
     plugin_settings:
       instance_name: Apple Note
