@@ -18,20 +18,20 @@ custom_fields:
   field_type: author_bio
   name: About This Plugin
   category: custom,personal
-  description: Send any Apple Note to your TRMNL. Setup takes about a minute. Save the plugin, copy the Webhook URL below, then install the Apple Shortcut. The shortcut needs only the UUID, which is the part after the final slash of the Webhook URL.
+  description: Put a shopping list, daily plan or reminder from Apple Notes on your TRMNL. Save this plugin, copy the private Webhook URL, install the Apple Shortcut with only its UUID, then share a short test note from Notes. Each share sends a snapshot of the note, not a live sync of your library.
   email_address: michael.kurath@gmail.com
   github_url: https://github.com/michaelkurath/TRMNL_Apple-Note
   learn_more_url: https://github.com/michaelkurath/TRMNL_Apple-Note#quick-setup
 - keyname: webhook_url
   field_type: copyable_webhook_url
   name: 1. Copy your Webhook URL
-  description: Save the plugin first, then copy this URL. Its UUID is the part after the final slash.
+  description: Save the plugin first and copy this URL. Paste only the part after its final slash (the UUID) into the Shortcut, not the entire URL.
   help_text: Keep this URL private. Anyone with it can update your display.
 - keyname: apple_note_shortcut
   field_type: copyable
   name: 2. Install the Apple Shortcut
   description: Open the <a href="https://www.icloud.com/shortcuts/f9cb583e81af4946a0cec64ebd0fea49" target="_blank" rel="noopener" class="underline">Apple Note shortcut</a>. During its first setup, enter only the UUID from the end of your Webhook URL.
-  help_text: Afterwards, share any Apple Note to the shortcut.
+  help_text: Create a short test note, tap Share in Notes, then choose Apple Note. Check the plugin preview before your device refreshes.
   value: https://www.icloud.com/shortcuts/f9cb583e81af4946a0cec64ebd0fea49
 - keyname: text_size
   field_type: select
