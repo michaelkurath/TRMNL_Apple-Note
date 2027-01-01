@@ -39,3 +39,9 @@ test("renders an empty state for absent, blank, or non-text notes", () => {
     assert.deepEqual(result(input), { Note: "", DateSent: "" });
   }
 });
+
+test("preserves every line in the synthetic catalogue webhook payload", () => {
+  const demo = require("../examples/recipe-demo.json");
+  assert.deepEqual(result(demo), demo.merge_variables);
+  assert.equal(result(demo).Note.split("\n").length, 5);
+});
